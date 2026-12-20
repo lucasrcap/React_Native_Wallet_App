@@ -7,13 +7,14 @@ import { onAuthStateChanged } from "firebase/auth";
 import { auth } from "../../firebase/config";
 import { styles } from "../../../assets/styles/home.styles";
 import { Ionicons } from "@expo/vector-icons";
-import { PageLoader } from "../../../components/PageLoader"
+import  PageLoader  from "../../../components/PageLoader"
 import { BalanceCard } from "../../../components/BalanceCard";
-import { NoTransactionsFound } from "../../../components/NoTransactionsFound";
+import  NoTransactionsFound  from "../../../components/NoTransactionsFound";
 import { TransactionItem } from "../../../components/TransactionItem";
 
 
 export default function Page() {
+  
   const router = useRouter();
   const [user, setUser] = useState(auth.currentUser);
   const [refreshing, setRefreshing] = useState(false);
